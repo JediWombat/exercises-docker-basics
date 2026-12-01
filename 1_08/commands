@@ -1,0 +1,5 @@
+cp ../1_07/Dockerfile .
+vim Dockerfile
+docker build -t web-server .
+docker run web-server
+
